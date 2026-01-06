@@ -1,0 +1,525 @@
+*{
+    margin:0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.ai{
+    background-image:url(./images/banner-bg.png);
+    background-position:center;
+    background-size:cover;
+    width: 100%;
+    height:850px;
+}
+.aii{
+    font-family:cursive;
+    color: white;
+    font-weight: bold;
+    font-size:70px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom:50px;
+}
+.aii1{
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-family: cursive;
+    margin-left:400px;
+}
+.aii1:hover{
+    background-color: blue;
+    border-style: solid;
+    border-color: blue;
+    padding:10px 20px;
+    border-radius:10px;
+    transition:0.8s;
+}
+
+.aiii{
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-family: cursive;
+    margin-left:50px;
+
+}
+.aiii:hover{
+    background-color: blue;
+    border-style: solid;
+    border-color: blue;
+    padding:10px 20px;
+    border-radius:10px;
+    transition:0.8s;
+}
+.aiiii{
+    font-family: cursive;
+    font-weight: bold;
+    font-size: 80px;
+    text-align: center;
+    color: white;
+    text-transform: uppercase;
+    margin-top: 100px;
+}
+.aiiiii{
+    font-family: cursive;
+    color: white;
+    width:720px;
+    margin-left:400px;
+    margin-top:30px;
+    text-align: justify;
+}
+.a1{
+margin-left:580px;
+padding: 12px;
+width: 200px;
+border-radius:50px;
+border-color: white;
+border-style: solid;
+margin-top: 50px;
+background-color: white;
+font-size: 16px;
+}
+.a1:hover{
+color: white;
+background-color: blue;
+padding: 12px;
+width: 200px;
+border-radius:50px;
+border-color:blue;
+border-style: solid;
+margin-top: 50px;
+font-size: 16px;
+transition:0.8s;
+}
+.bi{
+    font-weight: bold;
+    color: black;
+    font-size:40px;
+    margin-left: 190px;
+    margin-top:90px;
+}
+.bii{
+    line-height:60px;
+    margin-left: 190px;
+    margin-bottom: 70px;
+}
+.biii{
+    display:flex;
+    justify-content: center;
+    
+}
+.biiii{
+    margin-left:27px;
+    margin-right:27px;
+}
+.biiiii{
+    padding:10px 7px;
+    width:150px;
+    background-color:blue;
+    border-style: solid;
+    border-color: blue;
+    border-radius:50px;
+    color: white;
+    font-size:16px;
+    margin-left:87px;
+    margin-top: 35px;
+    font-weight: bold;
+}
+.biiiii:hover{
+    background-color: black;
+    color: white;
+    transition:0.8s;
+    border-color:black;
+    border-style: solid;
+}
+.biiiii1{
+    padding:10px 7px;
+    width:150px;
+    background-color:black;
+    border-style: solid;
+    border-color:black;
+    border-radius:50px;
+    color: white;
+    font-size:16px;
+    margin-left:93px;
+    margin-top: 35px;
+    font-weight: bold;
+}
+.c{
+    display: flex;
+}
+.ci{
+  color: black;  
+  font-size:30px;
+  font-weight: bold;
+  margin-top:100px;
+  margin-left:80px;
+}
+.cii{
+    margin-top:30px;
+    width:480px;
+    margin-left:80px;
+    margin-right:30px;
+    line-height:27px;
+    color: rgba(0, 0, 0, 0.808);
+}
+.ciii{
+background-color: black;
+border-color:black;
+color: white;
+border-style: solid;
+margin-left:80px;
+margin-top:40px;
+padding:15px 13px;
+border-radius:50px;
+font-size:16px;
+font-weight: bold;
+width: 160px;
+}
+.ciii:hover{
+    background-color: blue;
+    border-style: solid;
+    border-color: blue;
+}
+.ciiii{
+    width:703px;
+    height:470px;
+    margin-top: 50PX;
+    margin-left: 56px;
+}
+.d{
+    background-image:url(./images/blog-bg.png);
+    background-position:center;
+    background-size: cover;
+    width:100%;
+    height:1009px;
+    margin-top:100px;
+}
+.di{
+    text-align: center;
+    font-size:40px;
+    font-weight: bold;
+    color:white;
+    padding-top:230px;
+}
+.dii{
+    text-align: center;
+    width: 790px;
+    color: white;
+    margin-left:300px;
+    line-height:27px;
+    margin-top:20px;
+}
+.diii{
+ margin-left:600px;
+ background-color:white;
+ opacity:0.4;
+ border-radius: 100px;
+ margin-top:120px;
+ cursor: pointer
+    
+}
+
+.e{
+    text-align: center;
+    font-weight: bold;
+    font-size:50px;
+}
+.ei{
+    background-color:rgba(255, 255, 255, 0.863);
+    width: 970px;
+    height: 450px;
+    margin-left: 150px;
+    border-radius:28px;
+    box-shadow:2px 2px 2px 2px;
+}
+.eii{
+    border-style: solid;
+    border-color:black;
+    border-width:thin;
+    width: 410px;
+    padding:50px;
+    padding-top:90px;
+    text-align: center;
+    margin-top: 80px;
+    height:160px;
+    margin-left:50px;
+    border-radius: 30px;
+    
+}
+
+.e1{
+    display: flex;
+}
+.e2{
+    display: flex;
+    margin-top:140px;
+    margin-left: 40px;
+}
+.e3{
+   margin-left: 90px; 
+   margin-top: 30px;
+}
+.e4{
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-left:30px;
+    margin-top:50px;
+    font-size:27px;
+}
+.e5{
+    text-transform: uppercase;
+    color: rgba(0, 128, 0, 0.808);
+    margin-left: 30px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+.f{
+    text-align: center;
+    font-size:40px;
+    font-weight: bold;
+    margin-top: 200px;
+}
+.fi{
+    width:700px;
+    text-align: center;
+    margin-top:40px;
+    margin-left: 350px;
+    line-height:23px;
+}
+.fii{
+    background-color: black;
+    color: white;
+    border-color: black;
+    border-style: solid;
+    border-radius:50px;
+    padding:15px 13px;
+    width: 150px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-left: 600px;
+    margin-top: 50px;
+}
+.g{
+    border-style:solid;
+    border-width:thin;
+    border-color: rgba(0, 0, 0, 0.795);
+    margin-top:70px;
+    width:999px;
+    margin-left:150px;
+    border-radius:30px;
+}
+.gi{
+    display: flex;
+    padding:20px;
+}
+.gii{
+    font-size: 40px;
+    font-weight: bold;
+}
+.giii{
+   
+    padding:10px 7px;
+    width:150px;
+    background-color:blue;
+    border-style: solid;
+    border-color: blue;
+    border-radius:50px;
+    color: white;
+    font-size:16px;
+    font-weight: bold;
+    margin-left:400px;
+}
+.giii:hover{
+    background-color:black;
+    border-style: solid;
+    border-color:black;
+    padding:10px 20px;
+    border-radius:50px;
+    transition:0.8s;
+}
+.h{
+    background-image: url(./images/footer-bg.png);
+    background-position: center;
+    background-size: cover;
+    width:100%;
+    height:100vh;
+    margin-top:50px;
+}
+.hi{
+    width:320px;
+    padding:15px;
+    font-size:16px;
+    text-transform: uppercase;
+    border-color:transparent;
+    background-color: transparent;
+    border-style: solid;
+    font-family: cursive;
+    border-radius: 50px;
+}
+.hii{
+    padding:18px;
+    background-color:transparent;
+    text-decoration: none;
+    font-size:16px;
+    text-transform: uppercase;
+    float: right;
+    
+}
+.hiii{
+    border-style: solid;
+    width: 500px;
+    border-radius: 50px;
+    background-color: white;
+    border-width: thin;
+    border-color: white;
+}
+
+.hiiii{
+    padding-top: 250px;
+    padding-left: 380px;
+}
+
+.h1{
+    margin-top:30px;
+    margin-left:600px;
+}
+.h2{
+    color: white;
+    margin-top:10px;
+    margin-left:555px;
+}
+.h3{
+margin-left:10px;
+margin-top: 40px;
+}
+.h4{
+margin-left: 550px;
+}
+.h5{
+    background-color:lightgreen;
+    margin-top: 40px;
+    padding: 25px;
+}
+.h6{
+    color: white;
+    font-family: cursive;
+    text-transform: uppercase;
+    text-align: center;
+}
+.j{
+    background-image: url(./images/banner-bg.png);
+    width:100%;
+    height:200px;
+}
+
+.k{
+    text-transform:uppercase;
+    text-align: center;
+    font-size: 43px;
+    font-weight: bold;
+    margin-top: 50px;
+    font-family: cursive;
+    margin-bottom: 60px;
+}
+.ki{
+    width: 730px;
+    font-size: 18px;
+    text-transform: uppercase;
+    padding: 13px;
+    border-style: solid;
+    border-color: blueviolet;
+    border-width: thin;
+    margin-top: 17px;
+    margin-left:300px;
+}
+.kii{
+    height:220px;
+   width:756px; 
+   margin-left:300px;
+   margin-top: 30px;
+   text-transform: uppercase;
+   border-style: solid;
+   border-color: blueviolet;
+   border-width: thin;
+}
+.kiii{
+    padding:15px;
+    color:white;
+    background-color: black;
+    width:170px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    font-size:18px;
+    font-weight:500px;
+    border-style: solid;
+    border-color: black;
+    margin-top: 50px;
+    margin-left: 540px;
+}
+.kiii:hover{
+    background-color: blue;
+    border-color: blue;
+    transition:0.5s;
+}
+@media screen and (max-width:420px) {
+    body{
+        background: orange;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
